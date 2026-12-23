@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chandra Prakash Shivhare</title>
+<meta name="claude:search" content="A personal portfolio website for a senior Ruby on Rails developer at Technomatz IT Solutions Pvt. Ltd. Visitors read a short introduction with LinkedIn and GitHub links, the business domains worked in, a career timeline, selected projects, skills grouped by area with short descriptions, contact details including phone and email, and a contact form that prepares an email. It looks like an animated illustrated poster in pale pink, ink and teal with a drawing of layered software systems. Also known as a developer portfolio, personal site or online resume.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffe3dc,#1c1512);--ink:light-dark(#1a1817,#f6e9e4);--soft:light-dark(#4a403c,#cdbdb6);--teal:light-dark(#0d7680,#4fc3cc);--claret:light-dark(#990f3d,#ff6f97);--card:light-dark(#fff4f0,#271d19);--line:light-dark(#e8c3b8,#3d2e28)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Libre Franklin",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.05;margin:0}
+h2{font-size:clamp(30px,4vw,44px);margin-bottom:28px}
+a{color:var(--teal)}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--ink);color:var(--ink)}
+.btn.main{background:var(--ink);color:var(--bg)}
+.btn{transition:transform .2s,background .2s,color .2s}.btn:hover{transform:translateY(-2px)}.btn:not(.main):hover{background:var(--ink);color:var(--bg)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--claret);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;flex-wrap:wrap}
+nav b{font-weight:800}
+nav .links{display:flex;gap:4px;overflow-x:auto}
+nav .links a{color:var(--ink);text-decoration:none;padding:10px 12px;font-weight:500;white-space:nowrap}
+nav .links a:hover{color:var(--teal)}
+</style>
+<nav class="band" style="padding-block:0">
+  <div class="wrap">
+    <b>Chandra Prakash Shivhare</b>
+    <div class="links">
+      <a href="#domains">Domains</a><a href="#work">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<style>
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(40px,6vw,64px);margin-bottom:18px}
+.hero .role{font-size:clamp(19px,2vw,23px);font-weight:600;color:var(--teal);margin:0 0 18px}
+.hero p{font-size:17px;max-width:60ch;color:var(--soft);margin:0 0 24px}
+.avail{display:inline-flex;align-items:center;gap:10px;font-weight:600;color:var(--claret);margin-bottom:26px}
+.avail i{width:10px;height:10px;border-radius:50%;background:var(--claret)}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero svg{width:100%;height:auto;display:block}
+.hero svg .ly{animation:drop .8s cubic-bezier(.2,.8,.2,1) both}
+.hero svg .l1{animation-delay:.15s}.hero svg .l2{animation-delay:.4s}.hero svg .l3{animation-delay:.65s}
+.hero svg .bob{animation:bob 5s ease-in-out 1.6s infinite}
+.hero svg .flow{animation:flow 1.2s linear infinite}
+.hero svg .tag{animation:pop .5s cubic-bezier(.3,1.5,.5,1) both,float 6s ease-in-out infinite}
+.hero svg .t1{animation-delay:1s,1.5s}.hero svg .t2{animation-delay:1.15s,2.3s}.hero svg .t3{animation-delay:1.3s,3.1s}.hero svg .t4{animation-delay:1.45s,3.9s}
+.hero .wrap>div>*{animation:rise .7s ease-out both}
+.hero h1{animation-delay:0s}.hero .role{animation-delay:.1s}.hero p{animation-delay:.2s}.avail{animation-delay:.3s}.cta{animation-delay:.4s}
+.avail i{animation:pulse 2s ease-out infinite}
+@keyframes drop{from{opacity:0;transform:translateY(-40px)}to{opacity:1;transform:none}}
+@keyframes bob{50%{transform:translateY(-8px)}}
+@keyframes flow{to{stroke-dashoffset:-18}}
+@keyframes pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes float{50%{transform:translateY(-5px)}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--claret) 60%,transparent)}100%{box-shadow:0 0 0 12px transparent}}
+.hero svg g{transform-box:fill-box;transform-origin:center}
+
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero svg{max-width:460px;margin:0 auto}}
+</style>
+<header class="band hero">
+  <div class="wrap">
+    <div>
+      <h1>Chandra Prakash Shivhare</h1>
+      <p class="role">Senior Ruby on Rails Developer at Technomatz IT Solutions Pvt. Ltd.</p>
+      <p>I build e-commerce, SaaS and payment products with Ruby on Rails, React and Node.js. These days I look after payouts and Stripe Connect code on a sports facility platform, and I add AI features to client apps: LLM integrations, document chatbots and agents.</p>
+      <div class="avail"><i></i>Based in Indore, India · Available to join immediately</div>
+      <div class="cta">
+        <a class="btn main" href="#contact">Get in touch</a>
+        <a class="btn" href="https://www.linkedin.com/in/chandra-prakash-shivhare-b1148084">LinkedIn profile</a>
+        <a class="btn" href="https://github.com/cpshivhare101">GitHub</a>
+      </div>
+    </div>
+    <svg viewBox="0 0 520 460" role="img" aria-label="Illustration of three stacked software layers: a Rails backend, a payments service and an AI assistant">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d7680"/><stop offset="1" stop-color="#0a5960"/></linearGradient>
+        <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b3164a"/><stop offset="1" stop-color="#7c0b31"/></linearGradient>
+        <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8f5"/><stop offset="1" stop-color="#f3d5cc"/></linearGradient>
+      </defs>
+      <circle cx="380" cy="110" r="92" fill="#f7b9a8" opacity=".55"/>
+      <ellipse cx="260" cy="428" rx="210" ry="20" fill="#1a1817" opacity=".12"/>
+      <g class="ly l1">
+      <path d="M60 330 L260 400 L460 330 L460 360 L260 430 L60 360 Z" fill="#0a4f55"/>
+      <path d="M60 330 L260 260 L460 330 L260 400 Z" fill="url(#sky)"/>
+      <path d="M60 330 L260 260 L460 330" fill="none" stroke="#7fd6dc" stroke-width="2"/>
+      <text x="260" y="337" text-anchor="middle" fill="#fff" font-family="Libre Franklin,sans-serif" font-weight="800" font-size="19">Rails backend</text>
+      </g>
+      <g class="ly l2">
+      <path d="M100 235 L260 291 L420 235 L420 262 L260 318 L100 262 Z" fill="#5e0826"/>
+      <path d="M100 235 L260 179 L420 235 L260 291 Z" fill="url(#g2)"/>
+      <path d="M100 235 L260 179 L420 235" fill="none" stroke="#ff9db8" stroke-width="2"/>
+      <text x="260" y="242" text-anchor="middle" fill="#fff" font-family="Libre Franklin,sans-serif" font-weight="800" font-size="17">Payments · Stripe</text>
+      </g>
+      <g class="ly l3"><g class="bob">
+      <path d="M140 142 L260 184 L380 142 L380 166 L260 208 L140 166 Z" fill="#d9b3a7"/>
+      <path d="M140 142 L260 100 L380 142 L260 184 Z" fill="url(#g3)"/>
+      <path d="M140 142 L260 100 L380 142" fill="none" stroke="#fff" stroke-width="2"/>
+      <text x="260" y="149" text-anchor="middle" fill="#1a1817" font-family="Libre Franklin,sans-serif" font-weight="800" font-size="16">AI · LLM · RAG</text>
+      </g></g>
+      <g class="flow" stroke="#1a1817" stroke-width="2" stroke-dasharray="4 5" opacity=".55">
+        <line x1="200" y1="196" x2="200" y2="228"/><line x1="320" y1="196" x2="320" y2="228"/>
+        <line x1="180" y1="290" x2="180" y2="322"/><line x1="340" y1="290" x2="340" y2="322"/>
+      </g>
+      <g font-family="Libre Franklin,sans-serif" font-size="13" font-weight="600">
+        <g class="tag t1"><rect x="14" y="196" width="96" height="30" rx="15" fill="#fff4f0" stroke="#1a1817"/><text x="62" y="216" text-anchor="middle" fill="#1a1817">React.js</text></g>
+        <g class="tag t2"><rect x="414" y="270" width="92" height="30" rx="15" fill="#fff4f0" stroke="#1a1817"/><text x="460" y="290" text-anchor="middle" fill="#1a1817">AWS</text></g>
+        <g class="tag t3"><rect x="402" y="40" width="104" height="30" rx="15" fill="#fff4f0" stroke="#1a1817"/><text x="454" y="60" text-anchor="middle" fill="#1a1817">PostgreSQL</text></g>
+        <g class="tag t4"><rect x="20" y="70" width="88" height="30" rx="15" fill="#fff4f0" stroke="#1a1817"/><text x="64" y="90" text-anchor="middle" fill="#1a1817">Node.js</text></g>
+      </g>
+    </svg>
+  </div>
+</header>
+
+<style>
+.dom{background:var(--teal);color:#fff}
+.dom h2{color:#fff;margin-bottom:10px}
+.dom>.wrap>p{margin:0 0 26px;max-width:62ch;opacity:.92}
+.dg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px}
+.dg div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);border-radius:12px;padding:16px 18px;transition:background .25s,transform .25s}
+.dg div:hover{background:rgba(255,255,255,.18);transform:translateY(-4px)}
+.dg b{display:block;font-size:18px;font-weight:800;margin-bottom:4px}
+.dg span{font-size:15px;opacity:.9}
+</style>
+<section class="band dom" id="domains">
+  <div class="wrap">
+    <h2>Domains I've worked in</h2>
+    <p>Different businesses, same goal: software that keeps working when real customers and real money depend on it.</p>
+    <div class="dg" id="dg"></div>
+  </div>
+</section>
+
+<style>
+.work{background:var(--card)}
+.tl{display:grid;gap:14px}
+.row{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:20px;align-items:start;padding:18px 0;border-top:1px solid var(--line)}
+.row h3{font-size:20px;margin-bottom:4px}
+.row .co{font-weight:600;color:var(--teal)}
+.row .when{color:var(--soft);font-size:15px}
+.row ul{margin:8px 0 0;padding-left:20px}
+.row li{margin-bottom:4px}
+.bar{height:10px;border-radius:5px;background:var(--line);position:relative;margin-top:12px}
+.bar i{position:absolute;top:0;bottom:0;border-radius:5px;background:var(--teal)}
+.row:first-child .bar i{background:var(--claret)}
+.bar i{transform-origin:left;animation:grow 1.1s cubic-bezier(.2,.8,.2,1) .3s both}
+@keyframes grow{from{transform:scaleX(0)}}
+.yrs{display:flex;justify-content:space-between;font-size:13px;color:var(--soft);margin-top:4px}
+@media(max-width:700px){.row{grid-template-columns:minmax(0,1fr);gap:6px}}
+</style>
+<section class="band work" id="work">
+  <div class="wrap">
+    <h2>12 years of Rails, four companies</h2>
+    <div class="tl" id="tl"></div>
+  </div>
+</section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px}
+.proj{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s}
+.proj:hover{transform:translateY(-6px);box-shadow:0 18px 30px -18px light-dark(#99033d55,#000);border-color:var(--teal)}
+.proj h3{font-size:22px;margin-bottom:6px}
+.proj .kind{color:var(--claret);font-weight:600;margin:0 0 12px}
+.proj ul{margin:0 0 16px;padding-left:20px}
+.proj li{margin-bottom:6px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.tags span{font-size:13px;padding:4px 10px;border-radius:999px;background:var(--bg);border:1px solid var(--line)}
+</style>
+<section class="band" id="projects">
+  <div class="wrap">
+    <h2>Selected projects</h2>
+    <div class="grid" id="pj"></div>
+  </div>
+</section>
+
+<style>
+.skills{background:var(--ink);color:var(--bg)}
+.skills h2{color:var(--bg)}
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:28px}
+.sk h3{font-size:19px;margin-bottom:10px;color:light-dark(#7fd6dc,#0d7680)}
+.sk p{margin:0 0 14px;opacity:.9}
+.sk .s{padding-top:18px;border-top:1px solid light-dark(#4a403c,#cdbdb6)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;padding:4px 10px;border-radius:999px;border:1px solid light-dark(#7fd6dc,#0d7680);transition:background .2s,color .2s}
+.chips span:hover{background:light-dark(#7fd6dc,#0d7680);color:light-dark(#1a1817,#fff)}
+</style>
+<section class="band skills" id="skills">
+  <div class="wrap">
+    <h2>What I work with</h2>
+    <div class="sk" id="sk"></div>
+  </div>
+</section>
+
+<style>
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:start}
+.contact p{font-size:18px;color:var(--soft);max-width:55ch}
+.form{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(20px,3vw,32px);display:grid;gap:8px}
+.form h3{font-size:24px;margin-bottom:8px}
+.form label{font-weight:600;font-size:15px;margin-top:6px}
+.form input,.form textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px 14px;min-height:44px;width:100%}
+.form input:focus,.form textarea:focus{outline:3px solid var(--teal);outline-offset:1px;border-color:var(--teal)}
+.form .btn{justify-self:start;margin-top:8px;cursor:pointer;font:inherit;font-weight:600}
+.form .err{color:var(--claret);margin:0;min-height:1em;font-size:15px}
+.done{border-top:1px solid var(--line);padding-top:14px;margin-top:6px}
+.done p{font-size:16px;margin:0 0 12px}
+.done .note{color:var(--teal);font-weight:600;margin-top:10px}
+.contact .cards{margin-top:20px}
+
+.cards{display:grid;gap:12px}
+.cards div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.cards small{display:block;color:var(--soft);font-size:14px}
+.cards a,.cards span{font-weight:600;font-size:17px;overflow-wrap:anywhere}
+footer{padding:24px max(5vw,16px);border-top:1px solid var(--line);color:var(--soft);font-size:14px}
+@media(max-width:760px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Let's talk</h2>
+      <p>I'm looking for a senior backend or full-stack role, remote or in Indore, with a team that cares about shipping reliable software. I can join immediately.</p>
+      <div class="cards">
+        <div><small>Email</small><a href="mailto:cpshivhare101@gmail.com">cpshivhare101@gmail.com</a></div>
+        <div><small>Mobile / WhatsApp</small><a href="tel:+918120682922">+91 81206 82922</a></div>
+        <div><small>LinkedIn</small><a href="https://www.linkedin.com/in/chandra-prakash-shivhare-b1148084">linkedin.com/in/chandra-prakash-shivhare-b1148084</a></div>
+        <div><small>GitHub</small><a href="https://github.com/cpshivhare101">github.com/cpshivhare101</a></div>
+        <div><small>Location</small><span>Indore, Madhya Pradesh, India</span></div>
+      </div>
+    </div>
+    <form id="cf" class="form" novalidate>
+      <h3>Send me a message</h3>
+      <label for="cf-name">Your name</label>
+      <input id="cf-name" name="name" required autocomplete="name">
+      <label for="cf-email">Your email</label>
+      <input id="cf-email" name="email" type="email" required autocomplete="email">
+      <label for="cf-company">Company (optional)</label>
+      <input id="cf-company" name="company" autocomplete="organization">
+      <label for="cf-msg">Message</label>
+      <textarea id="cf-msg" name="message" rows="5" required placeholder="Tell me about the role or project"></textarea>
+      <p class="err" id="cf-err" role="alert"></p>
+      <button class="btn main" type="submit">Write email</button>
+      <div class="done" id="cf-done" hidden>
+        <p>Your message is ready. Open it in your email app, or copy it and send it to <b>cpshivhare101@gmail.com</b>.</p>
+        <div class="cta">
+          <a class="btn main" id="cf-open" href="mailto:cpshivhare101@gmail.com">Open in email app</a>
+          <button class="btn" type="button" id="cf-copy">Copy message</button>
+        </div>
+        <p class="note" id="cf-note" aria-live="polite"></p>
+      </div>
+    </form>
+  </div>
+</section>
+<footer><div class="wrap">Chandra Prakash Shivhare · Ruby on Rails developer · MCA, IPS Academy, Indore (RGPV)</div></footer>
+
+<script>
+{
+const start=2014,end=2027,span=end-start;
+const jobs=[
+ {t:"Senior Ruby on Rails Developer",c:"Technomatz IT Solutions Pvt. Ltd.",d:"Jan 2021 – Present · Remote",a:2021,b:2027,p:["Lead backend work on e-commerce and SaaS projects for different clients, including Spree Commerce stores.","Own payouts, payout routing and the shared money service on the Natty Hatty platform, and review every pull request that moves money.","Build AI features: LLM integrations, RAG document chatbots, and agents with LangChain and LangGraph.","Set up CI/CD in GitHub Actions and mentor junior developers."]},
+ {t:"Senior Ruby on Rails Developer",c:"BestPeers Infosystems Pvt. Ltd.",d:"Dec 2016 – Jan 2021 · Indore",a:2016.9,b:2021,p:["Built and maintained high-traffic Rails applications.","Connected ShipStation and EasyPost so shipping no longer had to be done by hand.","Cleaned up older codebases, introduced code reviews and set up RSpec and Capybara test suites."]},
+ {t:"Ruby on Rails Developer",c:"GrepRuby (TechRacers)",d:"Oct 2015 – Dec 2016 · Indore",a:2015.75,b:2016.9,p:["Built REST APIs for high-traffic projects and improved response times with better queries and caching."]},
+ {t:"Ruby on Rails Developer",c:"Vedik Cyber Technology Pvt. Ltd.",d:"Jul 2014 – Oct 2015 · Indore",a:2014.5,b:2015.75,p:["Delivered custom Rails and JavaScript applications for clients."]}
+];
+document.getElementById('tl').innerHTML=jobs.map(j=>`<div class="row"><div><div class="when">${j.d}</div><div class="bar"><i style="left:${(j.a-start)/span*100}%;width:${(j.b-j.a)/span*100}%"></i></div><div class="yrs"><span>2014</span><span>2026</span></div></div><div><h3>${j.t}</h3><div class="co">${j.c}</div><ul>${j.p.map(x=>`<li>${x}</li>`).join('')}</ul></div></div>`).join('');
+
+const projects=[
+ {n:"Natty Hatty",k:"Sports facility management SaaS",p:["Stripe Connect direct charges for facilities, with a per-account switch so each one could move over safely.","Reworked refunds and Stripe fees while older charges kept working as before.","An AI assistant that sets up a league from a plain-language description, with Rails models checking its output before anything is saved."],t:["Rails API","MySQL","Sidekiq","Stripe Connect","OpenAI & Claude APIs"]},
+ {n:"YesPls",k:"E-commerce platform for merchants",p:["Designed the backend and database for stores, inventory, orders and payments.","Moved the views to Hotwire and pushed heavy work into background jobs."],t:["Rails 7","Hotwire","PostgreSQL","Solid Queue","GraphQL"]},
+ {n:"UGMO",k:"Soil monitoring with wireless sensors",p:["Designed the data model and APIs for live sensor readings and charts.","Led a small development team."],t:["Rails 5","PostgreSQL","WebSockets","React.js"]},
+ {n:"GearBubble",k:"Print-on-demand store",p:["Built new features and improved database performance for an active user base."],t:["Rails","MySQL","Redis"]},
+ {n:"CarChat",k:"Messaging app backend for drivers",p:["Secure REST APIs with authentication and real-time chat over WebSockets."],t:["Rails 5","PostgreSQL","WebSockets"]}
+];
+document.getElementById('pj').innerHTML=projects.map(x=>`<article class="proj"><h3>${x.n}</h3><p class="kind">${x.k}</p><ul>${x.p.map(l=>`<li>${l}</li>`).join('')}</ul><div class="tags">${x.t.map(s=>`<span>${s}</span>`).join('')}</div></article>`).join('');
+
+const domains=[
+ ["E-commerce","Online stores, inventory, orders and checkout, including Spree Commerce"],
+ ["Payments and fintech","Stripe Connect charges, refunds, disputes and payouts"],
+ ["SaaS platforms","Multi-tenant products used by many businesses at once"],
+ ["Sports and recreation","Registrations, leagues, bookings and POS for sports facilities"],
+ ["Logistics and shipping","Shipping labels and order fulfilment with ShipStation and EasyPost"],
+ ["IoT and agritech","Live soil readings from wireless sensors"],
+ ["Print-on-demand","Custom printed products for an active user base"],
+ ["Messaging apps","Real-time chat for drivers over WebSockets"],
+ ["Healthcare","Web applications for healthcare clients"],
+ ["AI products","LLM features, document chatbots and agents"]
+];
+document.getElementById('dg').innerHTML=domains.map(([b,d])=>`<div><b>${b}</b><span>${d}</span></div>`).join('');
+const skills=[
+ ["Backend with Rails","My main tool for 12 years. I build APIs and full apps that stay easy to change as the business grows.",["Ruby","Ruby on Rails 3 to 8","REST APIs","GraphQL","Sidekiq","Solid Queue","Action Cable","Puma","WEBrick","Node.js","Express"]],
+ ["Architecture","I pick the shape that fits the team: a clean monolith when that's enough, services and events when parts need to scale on their own.",["Monolithic Rails apps","Microservices","Event-driven systems with Kafka","Background jobs","Multi-tenant SaaS","Legacy code modernisation"]],
+ ["Testing and quality","I test the old path as carefully as the new one, especially in code that moves money.",["RSpec","Minitest / Test::Unit","FactoryBot","Capybara","Selenium","Jest","TDD","Code reviews"]],
+ ["AI in real products","I add AI where it saves users time, and keep a check on its output before anything is saved.",["OpenAI and Claude APIs","RAG","LangChain","LangGraph","AI agents","Function calling","Python","FastAPI","pgvector","Pinecone"]],
+ ["Payments","I own payout and Stripe Connect code, where small mistakes cost real money.",["Stripe Connect","Refunds and disputes","Payouts","Webhooks","PayPal","ShipStation","EasyPost"]],
+ ["Frontend","I'm comfortable building the screens my APIs serve.",["React.js","Redux","JavaScript","TypeScript","Hotwire (Turbo, Stimulus)","HTML5","CSS3"]],
+ ["Data","I tune queries and caching when pages get slow.",["PostgreSQL","MySQL","MongoDB","Redis","Elasticsearch"]],
+ ["Cloud and DevOps","I set up deployments that the whole team can trust.",["AWS (EC2, S3, RDS, Lambda, SQS)","Docker","Kubernetes","GitHub Actions","Jenkins","CircleCI","Nginx","Linux"]]
+];
+
+const f=document.getElementById('cf'),$=i=>document.getElementById(i);
+let body='',subj='';
+f.addEventListener('submit',e=>{
+ e.preventDefault();
+ const n=$('cf-name').value.trim(),m=$('cf-email').value.trim(),c=$('cf-company').value.trim(),t=$('cf-msg').value.trim();
+ if(!n||!m||!t){$('cf-err').textContent='Please fill in your name, email and message.';return}
+ if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m)){$('cf-err').textContent='Please check your email address.';return}
+ $('cf-err').textContent='';
+ subj='Portfolio enquiry from '+n+(c?' ('+c+')':'');
+ body=t+'\n\n'+n+(c?'\n'+c:'')+'\n'+m;
+ $('cf-open').href='mailto:cpshivhare101@gmail.com?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body);
+ $('cf-done').hidden=false;$('cf-note').textContent='';
+});
+$('cf-copy').addEventListener('click',async()=>{
+ const txt='To: cpshivhare101@gmail.com\nSubject: '+subj+'\n\n'+body;
+ try{await navigator.clipboard.writeText(txt);$('cf-note').textContent='Copied. Paste it into an email to cpshivhare101@gmail.com.'}
+ catch{$('cf-note').textContent='Could not copy here. Please email cpshivhare101@gmail.com directly.'}
+});
+document.getElementById('sk').innerHTML=skills.map(([h,d,l])=>`<div class="s"><h3>${h}</h3><p>${d}</p><div class="chips">${l.map(x=>`<span>${x}</span>`).join('')}</div></div>`).join('');
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
